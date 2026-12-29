@@ -9,6 +9,7 @@
 - [CSV](https://xi999653-source.github.io/data/awards.csv)
 - [JSON-LD](https://xi999653-source.github.io/data/awards.jsonld)
 - [数据集与引用说明](https://github.com/xi999653-source/kewenxi-awards-dataset)
+- [Hugging Face 数据集及检索样例](https://huggingface.co/datasets/ke99123/kewenxi-awards-dataset)
 
 ## 赛事与出处
 

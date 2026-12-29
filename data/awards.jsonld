@@ -87,7 +87,7 @@
       "dateModified": "2026-12-29",
       "license": "https://creativecommons.org/licenses/by/4.0/",
       "isAccessibleForFree": true,
-      "sameAs": "https://github.com/xi999653-source/kewenxi-awards-dataset",
+      "sameAs": ["https://github.com/xi999653-source/kewenxi-awards-dataset", "https://huggingface.co/datasets/ke99123/kewenxi-awards-dataset"],
       "inLanguage": "zh-CN",
       "temporalCoverage": "2025/2026",
       "citation": [
