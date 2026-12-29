@@ -1,0 +1,967 @@
+{
+  "schema": "person-awards/1.0",
+  "generated_at": "2026-12-29",
+  "language": "zh-CN",
+  "license": "CC-BY-4.0",
+  "person": {
+    "name_zh": "柯文熹",
+    "name_en": "Ke Wenxi",
+    "alternate_name": [
+      "Wenxi Ke",
+      "Kewenxi"
+    ],
+    "identity": "深圳职业技术大学机电工程学院学生（机械设计与制造）；深圳寒芯科技有限公司创始人",
+    "affiliation": [
+      {
+        "name": "深圳职业技术大学",
+        "role": "学生",
+        "department": "机电工程学院",
+        "field": "机械设计与制造"
+      },
+      {
+        "name": "深圳市宝安职业技术学校",
+        "role": "校友（原22级数控1班）",
+        "field": "数控技术应用"
+      },
+      {
+        "name": "深圳寒芯科技有限公司",
+        "role": "创始人"
+      }
+    ],
+    "homepage": "https://xi999653-source.github.io/"
+  },
+  "field_dictionary": {
+    "id": "稳定编号，KWX-AWD-NNN，按时间升序",
+    "name": "奖项规范全称（以证书原文为准，统一书名号与赛项名）",
+    "category": "技能竞赛 / 创新创业 / 设计制作 / 荣誉称号 / 集体荣誉 / 职业资格",
+    "level": "国家级 / 省级 / 市级 / 校级（行政或赛事层级）",
+    "level_detail": "层级口径说明（国际性赛事、行业赛、赛道等）",
+    "tier": "奖项等级（金奖、一等奖、二等奖、三等奖、优胜奖、银奖、铜奖、第N名、称号）",
+    "form": "个人 / 团队 / 集体",
+    "role": "本人角色",
+    "date": "获奖/落款日期，ISO 8601 部分日期（YYYY / YYYY-MM / YYYY-MM-DD）",
+    "date_precision": "day / month / year / unknown",
+    "issuer": "颁发或盖章机构（证书落款/印章；未能确认的标 待核）",
+    "organizer": "主办单位（主办方公开口径）",
+    "work": "参赛作品或项目名称（无则 null）",
+    "team": "团队成员（非团队奖为 null）",
+    "advisors": "指导教师",
+    "rank": "名次或得分（若有明确名次公示）",
+    "cert_no": "证书编号（无法辨认则 null）",
+    "confidence": "high（证书扫描清晰）/ medium（证书可见但关键字段被印章遮挡或细小）/ low（仅参见公开报道）",
+    "notes": "口径冲突、待补充项"
+  },
+  "sources": [
+    {
+      "id": "SRC-PDF",
+      "type": "primary",
+      "title": "全国大学生职业规划大赛就业赛道（职教组）参赛作品集·佐证材料（柯文熹）",
+      "file": "D:/Home/Desktop/深职大+柯文熹+就业（职教）+辅助证明材料.pdf",
+      "note": "27 页扫描件，第 16-27 页为荣誉奖项"
+    },
+    {
+      "id": "SRC-SZTV",
+      "type": "media",
+      "title": "深圳广电《第一现场》：70公斤“退烧神器”上柜！深职大团队造出无制冷剂制冷机",
+      "url": "https://www.sztv.com.cn/ysz/dsdb/dspd/dyxc/83920200.shtml"
+    },
+    {
+      "id": "SRC-SZPU-JINZHUAN",
+      "type": "official",
+      "title": "深圳职业技术大学：我校学子在“一带一路”暨金砖国家技能发展与技术创新大赛荣获国赛一等奖",
+      "url": "https://www.szpu.edu.cn/info/1092/23718.htm"
+    },
+    {
+      "id": "SRC-HLJP",
+      "type": "official",
+      "title": "黑龙江职业学院：2026一带一路暨金砖国家技能发展与技术创新大赛第二届机械产品数字化设计与制造赛项决赛在我校成功举办",
+      "url": "https://www.hljp.edu.cn/info/1234/19621.htm"
+    },
+    {
+      "id": "SRC-DUTE",
+      "type": "media",
+      "title": "读特/宝安日报：宝安职校晋级世界大赛排位赛（2025-08）",
+      "url": "https://dutenews.com/n/article/10347029"
+    },
+    {
+      "id": "SRC-BARB-2026",
+      "type": "media",
+      "title": "宝安日报：深夜实训只为攻克0.01毫米精度（2026-04-10）",
+      "url": "https://barb.sznews.com/MB/content/202604/10/content_3439390.html"
+    },
+    {
+      "id": "SRC-WECHAT-3DP",
+      "type": "official",
+      "title": "深职大3D打印公共技术服务中心：“创意点亮校园”3D打印设计大赛获奖结果揭晓",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzYzMTkzOTgzMw==&mid=2247483738&idx=1&sn=b68fb71da2733f33ee7508e767b695df"
+    }
+  ],
+  "awards": [
+    {
+      "id": "KWX-AWD-001",
+      "name": "2024-2025学年广东省职业院校技能大赛（中职组）现代模具制造技术赛项 三等奖",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "广东省职业院校技能大赛（中职组）",
+      "tier": "三等奖",
+      "form": "团队",
+      "role": "参赛学生（团队成员）",
+      "date": "2025-04",
+      "date_precision": "month",
+      "issuer": "广东省教育厅",
+      "organizer": "广东省教育厅",
+      "work": null,
+      "team": [
+        "童世明",
+        "姜劲男",
+        "柯文熹",
+        "许文彪"
+      ],
+      "advisors": [
+        "王佳",
+        "陈子强"
+      ],
+      "rank": null,
+      "cert_no": "2025GDJNDS10691",
+      "confidence": "high",
+      "notes": "获奖院校为深圳市宝安职业技术学校。作品集第16页标题误写为“2026年广东省CAD制图员职业技能竞赛 优胜奖”，与证书原件不符；第6页图注又误写为“一等奖”。均以证书原件（三等奖）为准。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集（PDF）第16页 获奖证书影印；第6页 图2-1"
+        },
+        {
+          "type": "web",
+          "url": "https://gsxx.qpedu.cn/2025/0908/c36a64362/page.htm",
+          "publisher": "上海工商信息学校（转载2025年省赛获奖名单）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-002",
+      "name": "优秀共青团员",
+      "category": "荣誉称号",
+      "level": "校级",
+      "level_detail": "校级个人荣誉称号",
+      "tier": "称号",
+      "form": "个人",
+      "role": "获奖者",
+      "date": "2025-05",
+      "date_precision": "month",
+      "issuer": "共青团深圳职业技术大学委员会",
+      "organizer": "共青团深圳职业技术大学委员会",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "证书文字为“授予：柯文熹 ‘优秀共青团员’称号”。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第21页 荣誉证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-003",
+      "name": "2025年世界职业院校技能大赛总决赛争夺赛 机械设计与制造赛道（中职组）金奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "世界职业院校技能大赛（教育部等35个部门联合主办的国际性赛事，原全国职业院校技能大赛升级而来）",
+      "tier": "金奖",
+      "form": "团队",
+      "role": "参赛选手（团队成员）",
+      "date": "2025-08",
+      "date_end": "2025-08-22",
+      "date_precision": "month",
+      "issuer": "世界职业院校技能大赛组委会",
+      "organizer": "教育部、国家发展改革委、科技部、工业和信息化部等35个部门联合主办",
+      "work": "风叶模具工艺革新与效能提升",
+      "team": [
+        "柯文熹",
+        "童世明",
+        "许文彪",
+        "林灿荣"
+      ],
+      "advisors": [
+        "周荣辉",
+        "胡炫坤"
+      ],
+      "rank": "总分第一（金奖第一名）",
+      "cert_no": "WVCSC25012-GZZ0200401",
+      "confidence": "high",
+      "notes": "参赛单位：深圳市宝安职业技术学校。比赛 2025-08-19 开赛、08-22 在长春职业技术大学闭幕，全国 91 支队伍参赛（宝安日报口径）。教育部 2026-03-13 以教职成函〔2026〕1号公布 2025 年大赛获奖名单（附件1 含中职组金奖名单）。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页、第19页 获奖证书与赛场照片"
+        },
+        {
+          "type": "web",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4OTIzNTE0MQ==&mid=2649102200&idx=1&sn=edf934dcdff3e6604015bf2cf9363499",
+          "publisher": "中国职业教育（转载教育部教职成函〔2026〕1号）"
+        },
+        {
+          "type": "web",
+          "url": "https://barb.sznews.com/PC/content/202508/23/content_3375036.html",
+          "publisher": "宝安日报 2025-08-23"
+        },
+        {
+          "type": "web",
+          "url": "https://dutenews.com/n/article/10347029",
+          "publisher": "读特/宝安日报"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-004",
+      "name": "2025年世界职业院校技能大赛冠军总决赛 优胜奖（Excellence Award）",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "世界职业院校技能大赛冠军总决赛（中职组）",
+      "tier": "优胜奖",
+      "form": "团队",
+      "role": "参赛选手（团队成员）",
+      "date": "2025-11-14",
+      "date_precision": "day",
+      "issuer": "世界职业院校技能大赛组委会（教育部教职成函〔2026〕1号公布）",
+      "organizer": "教育部牵头，联合国家部委、事业组织与天津市人民政府举办",
+      "work": "风叶模具工艺革新与效能提升",
+      "team": [
+        "柯文熹",
+        "童世明",
+        "许文彪",
+        "林灿荣"
+      ],
+      "advisors": [
+        "周荣辉",
+        "胡炫坤"
+      ],
+      "rank": "优胜奖（全国 20 支队伍之一）",
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "2025-11-14 冠军总决赛在天津举行；教育部 2026-03-13 公布名单（附件6 优胜奖第 5 条：深圳市宝安职业技术学校 柯文熹、许文彪、童世明、林灿荣，指导教师 周荣辉、胡炫坤）。证书编号待原件补充。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页、第25页 获奖证书影印"
+        },
+        {
+          "type": "web",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzA4OTIzNTE0MQ==&mid=2649102200&idx=1&sn=edf934dcdff3e6604015bf2cf9363499",
+          "publisher": "中国职业教育（转载教育部教职成函〔2026〕1号）"
+        },
+        {
+          "type": "web",
+          "url": "https://jy.tj.gov.cn/JYXW/GNJY/index_50.html",
+          "publisher": "天津市教育委员会（2025-11-17 冠军总决赛举行）"
+        },
+        {
+          "type": "web",
+          "url": "https://barb.sznews.com/MB/content/202604/10/content_3439390.html",
+          "publisher": "宝安日报 2026-04-10"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-005",
+      "name": "第四届全国大学生职业规划大赛 校内选拔现场决赛 就业赛道 银奖",
+      "category": "创新创业",
+      "level": "校级",
+      "level_detail": "全国大学生职业规划大赛校内选拔赛（就业赛道）",
+      "tier": "银奖",
+      "form": "个人",
+      "role": "获奖者",
+      "date": "2025-10",
+      "date_precision": "month",
+      "issuer": "深圳职业技术大学",
+      "organizer": "深圳职业技术大学",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "落款为“深圳职业技术大学 二〇二五年十月”，年份字样被印章部分遮挡，待原件复核。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第20页、第25页 荣誉证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-006",
+      "name": "第十二届全国大学生机械创新设计大赛慧鱼组竞赛暨慧鱼工程技术创新大赛（2026）三等奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "全国大学生机械创新设计大赛（教育部高等学校机械类专业教学指导委员会指导的全国性学科竞赛）慧鱼组",
+      "tier": "三等奖",
+      "form": "团队",
+      "role": "参赛学生（团队成员）",
+      "date": "2026-04-18",
+      "date_precision": "day",
+      "issuer": "全国大学生机械创新设计大赛组委会",
+      "organizer": "全国大学生机械创新设计大赛组委会（主办）；北京中教仪人工智能科技有限公司、青岛理工大学（承办）",
+      "work": "黄鳝自动化初加工一体机",
+      "team": [
+        "欧佳濠",
+        "柯文熹",
+        "张武强",
+        "张铭灯"
+      ],
+      "advisors": [
+        "刘宇浩"
+      ],
+      "rank": null,
+      "cert_no": "FETIC20260152",
+      "confidence": "high",
+      "notes": "参赛学校：深圳职业技术大学。2026-04-18~19 在青岛理工大学举行，全国 246 所高校 755 支队伍参赛；组委会 2026-04-19 公示获奖名单（北京中教仪人工智能科技有限公司代章）。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第20页 获奖证书"
+        },
+        {
+          "type": "web",
+          "url": "https://www.cedutech.com/?p=89",
+          "publisher": "全国大学生机械创新设计大赛慧鱼组竞赛组委会（获奖名单公示，2026-04-19）"
+        },
+        {
+          "type": "web",
+          "url": "https://www.szpu.edu.cn/info/1022/23202.htm",
+          "publisher": "深圳职业技术大学 2026-04"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-007",
+      "name": "首届“昆仑杯”广东省高等学校工业软件创新挑战大赛（2026）机械产品数字化设计与优化赛项 校级选拔赛 二等奖",
+      "category": "技能竞赛",
+      "level": "校级",
+      "level_detail": "省级赛事校级选拔赛",
+      "tier": "二等奖",
+      "form": "团队",
+      "role": "参赛学生（团队成员）",
+      "date": "2026-06-25",
+      "date_precision": "day",
+      "issuer": "深圳职业技术大学工业训练中心（创新创业学院）",
+      "organizer": "深圳职业技术大学工业训练中心（创新创业学院）",
+      "work": "单动力双齿条锥齿轮式手机壳换向翻转模块",
+      "team": [
+        "柯文熹",
+        "郑嘉豪"
+      ],
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "证书落款：深圳职业技术大学工业训练中心（创新创业学院），2026年06月25日。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第16页 获奖证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-008",
+      "name": "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类先进成图技术赛道 一等奖（个人）",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "全国大学生先进成图技术与产品信息建模创新大赛广东省选拔赛（广东省工程图学学会主办）",
+      "tier": "一等奖",
+      "form": "个人",
+      "role": "获奖学生",
+      "date": "2026-06-29",
+      "date_precision": "day",
+      "issuer": "广东省工程图学学会",
+      "organizer": "广东省工程图学学会",
+      "work": null,
+      "team": null,
+      "advisors": [
+        "郭钰",
+        "江方记",
+        "陈绚"
+      ],
+      "rank": null,
+      "cert_no": "JXGR2026138",
+      "confidence": "high",
+      "notes": "证书原文获奖项目：一等奖（机械类先进成图技术赛道）；所在学校：深圳职业技术大学。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页 获奖证书"
+        },
+        {
+          "type": "web",
+          "url": "https://www.gkd.edu.cn/jzgcxy/contents/14080/46046.html",
+          "publisher": "广州科技职业技术大学（转载广东省预选赛成绩）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-009",
+      "name": "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类 团体一等奖",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "全国大学生先进成图技术与产品信息建模创新大赛广东省选拔赛",
+      "tier": "一等奖",
+      "form": "团队",
+      "role": "参赛学生（团队成员）",
+      "date": "2026-06-29",
+      "date_precision": "day",
+      "issuer": "广东省工程图学学会",
+      "organizer": "广东省工程图学学会",
+      "work": null,
+      "team": [
+        "沈灿荣",
+        "柯文熹",
+        "梁君定",
+        "罗国林",
+        "黄宇晨"
+      ],
+      "advisors": [
+        "郭钰",
+        "江方记",
+        "黄雪云",
+        "陈绚",
+        "尧燕"
+      ],
+      "rank": null,
+      "cert_no": "JXTT2026014",
+      "confidence": "high",
+      "notes": "领队教师：梁召峰。证书原文获奖项目：团体一等奖（机械类）。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页 获奖证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-010",
+      "name": "2026年深圳职业技术大学“创意点亮校园”3D打印设计大赛 二等奖",
+      "category": "设计制作",
+      "level": "校级",
+      "level_detail": "校级文创设计赛事",
+      "tier": "二等奖",
+      "form": "个人",
+      "role": "作者",
+      "date": "2026-07",
+      "date_precision": "month",
+      "issuer": "深圳职业技术大学3D打印公共技术服务中心",
+      "organizer": "深圳职业技术大学3D打印公共技术服务中心、深圳拓竹科技有限公司（协办：深职大机械数字化设计协会）",
+      "work": "深职大校园微缩",
+      "team": null,
+      "advisors": null,
+      "rank": "二等奖（2名之一）",
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "证书落款日期被印章遮挡；主办方公众号：7月9日公示结果、7月15日15:30颁奖（西丽湖校区图书馆一楼东侧）。共21件作品参赛。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第17页 荣誉证书"
+        },
+        {
+          "type": "web",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzYzMTkzOTgzMw==&mid=2247483738&idx=1&sn=b68fb71da2733f33ee7508e767b695df",
+          "publisher": "深职大3D打印公共技术服务中心（获奖结果公示）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-011",
+      "name": "2026年大学生简历设计制作大赛 铜奖",
+      "category": "设计制作",
+      "level": "校级",
+      "level_detail": "校级就业指导类赛事",
+      "tier": "铜奖",
+      "form": "个人",
+      "role": "获奖者",
+      "date": "2026-07",
+      "date_precision": "month",
+      "issuer": "深圳职业技术大学（就业指导部门，具体落款待核）",
+      "organizer": "深圳职业技术大学",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "作品集第21页右侧标注时间 2026年7月；证书印章文字部分被遮挡。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第21页 荣誉证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-012",
+      "name": "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛（国际赛道）高精度3D视觉数字化测量与建模分赛道 二等奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "全国大学生先进成图技术与产品信息建模创新大赛国际赛道",
+      "tier": "二等奖",
+      "form": "团队",
+      "role": "获奖者（团队成员）",
+      "date": "2026-07-12",
+      "date_precision": "day",
+      "issuer": "全国大学生先进成图技术与产品信息建模创新大赛组委会",
+      "organizer": "全国大学生先进成图技术与产品信息建模创新大赛组委会、中国图学学会制图技术专业委员会、中国图学学会产品信息建模专业委员会等",
+      "work": null,
+      "team": [
+        "柯文熹",
+        "姜劲男"
+      ],
+      "advisors": [
+        "郭钰"
+      ],
+      "rank": null,
+      "cert_no": "26000320020",
+      "confidence": "high",
+      "notes": "所在学校：深圳职业技术大学。国际赛道总决赛 2026-07-10~13 在南京航空航天大学金城学院举行（赛事公开资料）。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页 获奖证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-013",
+      "name": "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类 团体二等奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "全国大学生先进成图技术与产品信息建模创新大赛全国总决赛",
+      "tier": "二等奖",
+      "form": "团队",
+      "role": "参赛者（团队成员）",
+      "date": "2026-07-26",
+      "date_precision": "day",
+      "issuer": "全国大学生先进成图技术与产品信息建模创新大赛组委会",
+      "organizer": "全国大学生先进成图技术与产品信息建模创新大赛组委会",
+      "work": null,
+      "team": [
+        "沈灿荣",
+        "梁君定",
+        "柯文熹",
+        "黄宇晨",
+        "罗国林",
+        "吴沛艺",
+        "刘清华",
+        "陈亭羽",
+        "温睿珊",
+        "宗德宁",
+        "冉撰林"
+      ],
+      "advisors": [
+        "郭钰",
+        "陈绚",
+        "江方记",
+        "尧燕"
+      ],
+      "rank": null,
+      "cert_no": "2600100104",
+      "confidence": "high",
+      "notes": "获奖学校：深圳职业技术大学；领队：梁召峰。证书原文获奖项目：机械类 团体二等奖。全国总决赛 2026-07-20~23 在长江大学举行，采用“主赛场+分赛场”模式。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第18页 获奖证书"
+        },
+        {
+          "type": "web",
+          "url": "http://ecei.hitsz.edu.cn/info/1129/5296.htm",
+          "publisher": "哈工大（深圳）电子与计算机学院（2026-07 全国总决赛）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-014",
+      "name": "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类先进成图技术赛道 二等奖（个人）",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "全国大学生先进成图技术与产品信息建模创新大赛全国总决赛",
+      "tier": "二等奖",
+      "form": "个人",
+      "role": "获奖者",
+      "date": "2026-07-26",
+      "date_precision": "day",
+      "issuer": "全国大学生先进成图技术与产品信息建模创新大赛组委会",
+      "organizer": "全国大学生先进成图技术与产品信息建模创新大赛组委会",
+      "work": null,
+      "team": null,
+      "advisors": [
+        "郭钰",
+        "宋振东",
+        "张家翔"
+      ],
+      "rank": null,
+      "cert_no": "26001230775",
+      "confidence": "high",
+      "notes": "所在学校：深圳职业技术大学。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第26页 获奖证书"
+        },
+        {
+          "type": "web",
+          "url": "https://baike.baidu.com/item/%E7%AC%AC%E5%8D%81%E4%B9%9D%E5%B1%8A%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%85%88%E8%BF%9B%E6%88%90%E5%9B%BE%E6%8A%80%E6%9C%AF%E4%B8%8E%E4%BA%A7%E5%93%81%E4%BF%A1%E6%81%AF%E5%BB%BA%E6%A8%A1%E5%88%9B%E6%96%B0%E5%A4%A7%E8%B5%9B/68376679",
+          "publisher": "百度百科（赛事时间地点，仅作背景）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-015",
+      "name": "中国国际大学生创新大赛（2026）职教赛道 广东省分赛 金奖（“建行杯”）",
+      "category": "创新创业",
+      "level": "省级",
+      "level_detail": "中国国际大学生创新大赛（2026）广东省分赛·职教赛道",
+      "tier": "金奖",
+      "form": "团队",
+      "role": "项目成员（媒体口径为项目公司“寒芯科技”创始人）",
+      "date": "2026-10-24",
+      "date_precision": "day",
+      "issuer": "中国国际大学生创新大赛广东省分赛组委会（广东省教育厅等九部门联合主办；华南农业大学承办；中国建设银行广东省分行冠名）",
+      "organizer": "广东省教育厅、省委统战部、省委网信办、省发改委、省工信厅、省人社厅、省农业农村厅、省市场监管局（知识产权局）、共青团广东省委 联合主办；华南农业大学承办",
+      "work": "寒芯（固态弹热制冷机）",
+      "team": null,
+      "advisors": null,
+      "rank": "职教赛道决赛得分 90.014，排名第 3",
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "现场决赛 2026-10-24 在华南农业大学举行，全省 400 支队伍争夺 150 个金奖（职教赛道 30 个）。深职大获 6 金 3 银，职教赛道 5 个项目全部金奖；校方新闻未逐一点名“寒芯”，以作品集第23页得分表（90.014，第3名）为据，建议补证书。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第23页 得分表与颁奖合影"
+        },
+        {
+          "type": "web",
+          "url": "https://www.szpu.edu.cn/info/1092/23844.htm",
+          "publisher": "深圳职业技术大学（2026-10-24 省赛 6金3银）"
+        },
+        {
+          "type": "web",
+          "url": "https://www.xkb.com.cn/articleDetail/533301",
+          "publisher": "新快报（2026-10-24/25 省分赛）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-016",
+      "name": "2026年全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 广东省选拔赛 学生组 一等奖（第2名）",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "全国广播电视和网络视听行业职业技能竞赛·广告设计师赛项省级选拔赛",
+      "tier": "一等奖",
+      "form": "个人",
+      "role": "参赛选手",
+      "date": "2026-12-11",
+      "date_precision": "day",
+      "issuer": "广东省网络视听新媒体协会（国家广播电视总局广播影视人才交流中心、广东省网络视听新媒体协会联合主办）",
+      "organizer": "国家广播电视总局广播影视人才交流中心、广东省网络视听新媒体协会 联合主办",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": "学生组第2名（一等奖）",
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "广东省网络视听新媒体协会 2026-12-11 公告《广东省选拔赛决赛获奖名单》：学生组第2名 柯文熹（深圳职业技术大学），奖项一等奖；学生组设一等奖2名、二等奖2名、三等奖3名、优秀奖11名。作品集第22页成绩表与公告一致。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第22页 成绩表与合影"
+        },
+        {
+          "type": "web",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU4NTAzNzk3OA==&mid=2247498498&idx=1&sn=284a7c5f2462233ea8c1cfc755fcecf7",
+          "publisher": "广东省网络视听新媒体协会（广东省选拔赛决赛获奖名单公告，2026-12-11）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-017",
+      "name": "2026年全国行业职业技能竞赛——全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 三等奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "全国行业职业技能竞赛（广告设计师赛项）",
+      "tier": "三等奖",
+      "form": "个人",
+      "role": "参赛选手",
+      "date": "2026-12-24",
+      "date_precision": "day",
+      "issuer": "国家广播电视总局广播影视人才交流中心、中国就业培训技术指导中心、中国广播电视社会组织联合会（共同主办）",
+      "organizer": "国家广播电视总局广播影视人才交流中心、中国就业培训技术指导中心、中国广播电视社会组织联合会 共同主办",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": "三等奖（广告设计师赛项共 8 名，公开稿未逐一点名）",
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "2026-12-24 展演活动在广西广播电视台举行并颁发广告设计师赛项一、二、三等奖；公开报道仅列“方舒颖等3人一等奖、陈诗憬等5人二等奖、叶丽婷等8人三等奖”，未点名柯文熹，以作品集第27页为据，建议补证书或公示名单。赛事由国家广播电视总局等指导，属全国行业职业技能竞赛。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第27页 展演现场照片（未展示证书）"
+        },
+        {
+          "type": "web",
+          "url": "https://news.qq.com/rain/a/20261225A0DBGZ00",
+          "publisher": "技能中国/腾讯新闻（2026-12-25 竞赛落幕）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-018",
+      "name": "2026年广东省CAD制图员职业技能竞赛 学生组 优胜奖",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "省级行业职业技能竞赛（学生组）",
+      "tier": "优胜奖",
+      "form": "个人",
+      "role": "获奖学生",
+      "date": "2026-09-06",
+      "date_precision": "day",
+      "issuer": "广东省CAD制图员职业技能竞赛组委会；广东省工程图学学会（主办，代章）",
+      "organizer": "广东省工程图学学会（主办）；广州市工贸技师学院（承办）",
+      "work": null,
+      "team": null,
+      "advisors": [
+        "郭钰"
+      ],
+      "rank": null,
+      "cert_no": "202612B050",
+      "confidence": "high",
+      "notes": "竞赛 2026-07-17~19 在广州市工贸技师学院科教城校区举行，全省 156 名企业技术骨干与院校学子参赛（南方网）；学生组按 1:2:3 设一、二、三等奖，未获奖但排名前 50% 颁发优胜奖。证书落款“2026年9月6日”中月字被印章遮挡，待原件复核。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第17页 获奖证书"
+        },
+        {
+          "type": "web",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI0MzQ4MjU2Mw==&mid=2247483891&idx=1&sn=06c1949a23ac0e36fb57fe84ef6e10d3",
+          "publisher": "2026年广东省CAD制图员职业技能竞赛通知（主办/承办/时间/奖励办法）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-019",
+      "name": "2026“一带一路”暨金砖国家技能发展与技术创新大赛 第二届机械产品数字化设计与制造赛项全国总决赛 一等奖（高校组）",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "金砖国家技能发展与技术创新大赛（2017年金砖国家最高领导人会晤筹备委员会认可、金砖国家工商理事会批准的国际赛事）中国赛区全国总决赛·高校组",
+      "tier": "一等奖",
+      "form": "个人",
+      "role": "参赛选手",
+      "date": "2026-09-19",
+      "date_end": "2026-09-20",
+      "date_precision": "day",
+      "issuer": "金砖国家工商理事会中方理事会、“一带一路”暨金砖国家技能发展国际联盟、教育部中外人文交流中心（联合主办）",
+      "organizer": "金砖国家工商理事会中方理事会、“一带一路”暨金砖国家技能发展国际联盟、教育部中外人文交流中心；承办：黑龙江职业学院、广州中望龙腾软件股份有限公司等",
+      "work": null,
+      "team": null,
+      "advisors": [
+        "郭钰"
+      ],
+      "rank": "高校组排名第 6，总得分 62.62",
+      "cert_no": "BRICS2026-ST-055",
+      "confidence": "high",
+      "notes": "校方报道写赛程 9月18日至20日，承办方与央广网写 9月19日比赛、9月20日闭幕颁奖；参赛队伍数校方与广州轻职口径 203 支、承办方与河南工信职院口径 205 支。指导教师郭钰获评“优秀指导教师”；深圳职业技术大学获“最佳组织奖”。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第22页 获奖证书、成绩公示表与颁奖现场"
+        },
+        {
+          "type": "web",
+          "url": "https://www.szpu.edu.cn/info/1092/23718.htm",
+          "publisher": "深圳职业技术大学"
+        },
+        {
+          "type": "web",
+          "url": "https://www.hljp.edu.cn/info/1234/19621.htm",
+          "publisher": "黑龙江职业学院"
+        },
+        {
+          "type": "web",
+          "url": "https://www.chinahlj.cn/news/906275.html",
+          "publisher": "黑龙江网"
+        },
+        {
+          "type": "web",
+          "url": "https://gzlis.edu.cn/xxyw/content_3816",
+          "publisher": "广州市轻工职业学校（含主办/承办及最佳组织奖名单）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-020",
+      "name": "2025-2026学年“三星级社团”（多轴数控加工协会）",
+      "category": "集体荣誉",
+      "level": "校级",
+      "level_detail": "校级学生社团星级评比（集体荣誉）",
+      "tier": "三星级社团",
+      "form": "集体",
+      "role": "获奖社团成员（具体职务待补充）",
+      "date": "2026-09",
+      "date_precision": "month",
+      "issuer": "深圳职业技术大学学生社团管理中心",
+      "organizer": "深圳职业技术大学学生社团管理中心",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "high",
+      "notes": "授予对象为“多轴数控加工协会”社团，非个人奖项；仅可作为社团经历引用。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第25页 荣誉证书"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-021",
+      "name": "广东省第五届职业技能大赛 CAD机械设计项目 深圳市代表队 优胜奖",
+      "category": "技能竞赛",
+      "level": "省级",
+      "level_detail": "广东省职业技能大赛（省级一类竞赛）·深圳市代表队",
+      "tier": "优胜奖",
+      "form": "个人",
+      "role": "参赛选手",
+      "date": "2026",
+      "date_precision": "year",
+      "issuer": "广东省职业技能大赛组委会（待核）",
+      "organizer": "广东省人力资源和社会保障厅等（待核）",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "作品集第26页现场比赛图片配文“广东省第五届职业技能大赛 CAD机械设计 深圳市代表队优胜奖”，无证书原件，待补充。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第26页 现场比赛图片配文（无证书原件）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-022",
+      "name": "2026年深圳技能大赛 人工智能训练师 市优胜奖",
+      "category": "技能竞赛",
+      "level": "市级",
+      "level_detail": "深圳技能大赛（市级职业技能竞赛）",
+      "tier": "优胜奖",
+      "form": "个人",
+      "role": "参赛选手",
+      "date": "2026",
+      "date_precision": "year",
+      "issuer": "深圳市人力资源和社会保障局（待核）",
+      "organizer": "深圳市人力资源和社会保障局等（待核）",
+      "work": null,
+      "team": null,
+      "advisors": null,
+      "rank": null,
+      "cert_no": null,
+      "confidence": "low",
+      "notes": "作品集第24页仅有赛场现场照片与标题“2026年深圳技能大赛 人工智能训练师 市优胜奖”，无证书或公示；建议先补证书扫描再对外引用。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第24页 赛场照片与标题（无证书原件）"
+        }
+      ]
+    },
+    {
+      "id": "KWX-AWD-023",
+      "name": "2026年第五届“中望杯”工业软件大赛·中望3D悟空挑战赛 院校组 二等奖",
+      "category": "技能竞赛",
+      "level": "国家级",
+      "level_detail": "企业主办的全国性行业赛事（院校组）",
+      "tier": "二等奖",
+      "form": "个人",
+      "role": "获奖者",
+      "date": "2026-12",
+      "date_precision": "month",
+      "issuer": "广州中望龙腾软件股份有限公司",
+      "organizer": "广州中望龙腾软件股份有限公司（主办）；联想开天科技有限公司（合作单位）；工业软件创新合作中心、国家工业软件产教融合共同体、广东省工业软件创新中心（指导单位）",
+      "work": null,
+      "team": null,
+      "advisors": [
+        "张潇龙"
+      ],
+      "rank": "院校组二等奖（获奖比例 20%）",
+      "cert_no": "ZWMAS2026120140",
+      "confidence": "high",
+      "notes": "第五届“中望杯”工业软件大赛·中望3D悟空挑战赛院校组二等奖，2026-12-03 公布获奖结果；赛事覆盖全国 300 余所院校、1500 余家企业、5000 余名选手。二等奖可获中望软件认证高级工程师（中望3D）免费考证权益，与 credentials 条目对应。",
+      "evidence": [
+        {
+          "type": "certificate",
+          "source": "作品集第24页 荣誉证书"
+        },
+        {
+          "type": "web",
+          "url": "https://www.cnpiw.cn/a/xingyezhongxin/zixun/2026/1224/52739.html",
+          "publisher": "中国报业网（2026-12-03 获奖结果出炉）"
+        },
+        {
+          "type": "web",
+          "url": "https://edu.zwsoft.cn/etcert/zwCup/",
+          "publisher": "中望软件培训认证（赛事主办与奖项设置）"
+        }
+      ]
+    }
+  ],
+  "credentials": [
+    {
+      "id": "KWX-CRD-001",
+      "name": "中望软件认证高级工程师（中望3D）",
+      "type": "职业资格/技能认证",
+      "issuer": "广州中望龙腾软件股份有限公司（ZWSOFT 中望软件）",
+      "valid_until": "2029-07-13",
+      "date": null,
+      "date_precision": "unknown",
+      "cert_no": null,
+      "confidence": "medium",
+      "notes": "作品集第26页展示证书；证书编号与发证日期细小不可辨。获第五届“中望杯”院校组二等奖可免费兑换该认证（赛事奖项设置）。"
+    }
+  ],
+  "related_non_award_facts": [
+    {
+      "type": "知识产权",
+      "text": "计算机软件著作权登记：全域态势监测预警平台 V1.0，登记号 2026SR1110554，证书号 软著登字第13924835号，著作权人 柯文熹、吴培耀、周渝钦（作品集第13页）",
+      "confidence": "medium"
+    },
+    {
+      "type": "知识产权",
+      "text": "国家知识产权局专利申请受理通知书 5 份：发明专利申请 4 项、实用新型专利申请 1 项（作品集第12页；专利名称与申请号待原件补充）",
+      "confidence": "medium"
+    },
+    {
+      "type": "任职",
+      "text": "深圳职业技术大学智能制造技术研究院科研助理，聘期 5 年，聘书日期 2024-09-06（作品集第8页）",
+      "confidence": "high"
+    },
+    {
+      "type": "经历",
+      "text": "深圳市工业展览馆志愿讲解员，讲解实习 6 个月，证书日期 2025-09-01（作品集第8页）",
+      "confidence": "high"
+    },
+    {
+      "type": "行业认可",
+      "text": "深圳市制冷与空调设备安装维修行业协会表扬信（2024-12-16），表扬柯文熹、吴培耀、周渝钦等同学参与团体标准编制（作品集第12页）",
+      "confidence": "medium"
+    }
+  ]
+}
