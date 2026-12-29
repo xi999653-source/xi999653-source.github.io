@@ -1,27 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://xi999653-source.github.io/</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://xi999653-source.github.io/llms.txt</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://xi999653-source.github.io/data/awards.json</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://xi999653-source.github.io/data/awards.csv</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
+  <url><loc>https://xi999653-source.github.io/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://xi999653-source.github.io/data/awards.json</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://xi999653-source.github.io/data/awards.csv</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://xi999653-source.github.io/data/awards.jsonld</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://xi999653-source.github.io/llms.txt</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

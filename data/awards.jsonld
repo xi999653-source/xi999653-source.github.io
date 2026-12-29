@@ -2,132 +2,131 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@id": "https://xi999653-source.github.io/#profile",
       "@type": "ProfilePage",
-      "@id": "https://xi999653-source.github.io/#profilepage",
       "url": "https://xi999653-source.github.io/",
-      "name": "柯文熹（Ke Wenxi）个人主页与获奖记录",
+      "name": "柯文熹（Ke Wenxi）｜机械设计与制造 · 个人主页与获奖档案",
+      "description": "柯文熹（Ke Wenxi），深圳职业技术大学机电工程学院机械设计与制造专业学生。收录世界职业院校技能大赛、金砖大赛、高教杯等竞赛记录，附作品、团队角色与核验来源。",
       "inLanguage": "zh-CN",
-      "dateModified": "2026-12-29",
+      "mainEntity": {
+        "@id": "https://xi999653-source.github.io/#person"
+      },
+      "hasPart": {
+        "@id": "https://xi999653-source.github.io/#data"
+      },
       "isPartOf": {
         "@id": "https://xi999653-source.github.io/#website"
       },
-      "mainEntity": {
+      "dateModified": "2026-12-29"
+    },
+    {
+      "@id": "https://xi999653-source.github.io/#website",
+      "@type": "WebSite",
+      "url": "https://xi999653-source.github.io/",
+      "name": "柯文熹 · Ke Wenxi",
+      "inLanguage": "zh-CN",
+      "author": {
         "@id": "https://xi999653-source.github.io/#person"
       }
     },
     {
-      "@type": "WebSite",
-      "@id": "https://xi999653-source.github.io/#website",
-      "url": "https://xi999653-source.github.io/",
-      "name": "柯文熹 个人主页",
-      "inLanguage": "zh-CN"
-    },
-    {
-      "@type": "Person",
       "@id": "https://xi999653-source.github.io/#person",
+      "@type": "Person",
       "name": "柯文熹",
-      "alternateName": [
-        "Ke Wenxi",
-        "Wenxi Ke",
-        "Kewenxi"
-      ],
+      "alternateName": "Ke Wenxi",
       "url": "https://xi999653-source.github.io/",
-      "disambiguatingDescription": "深圳职业技术大学机电工程学院学生（机械设计与制造方向），深圳寒芯科技有限公司创始人，从事固态弹热制冷与机械数字化设计；与英国纪录片导演柯文思（Malcolm Clarke）非同一人。",
-      "description": "深圳职业技术大学机电工程学院学生，深圳寒芯科技有限公司创始人。获2025年世界职业院校技能大赛总决赛争夺赛机械设计与制造赛道（中职组）金奖、2025年世界职业院校技能大赛冠军总决赛优胜奖、2026“一带一路”暨金砖国家技能发展与技术创新大赛机械产品数字化设计与制造赛项全国总决赛一等奖、第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛全国赛个人二等奖等。",
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "深圳职业技术大学",
-          "department": "机电工程学院"
-        },
-        {
-          "@type": "EducationalOrganization",
-          "name": "深圳市宝安职业技术学校"
-        }
-      ],
-      "affiliation": [
-        {
-          "@type": "Organization",
-          "name": "深圳寒芯科技有限公司",
-          "role": "创始人"
-        },
-        {
-          "@type": "Organization",
-          "name": "深圳职业技术大学智能制造技术研究院",
-          "role": "科研助理"
-        }
-      ],
-      "jobTitle": "深圳寒芯科技有限公司创始人",
+      "description": "深圳职业技术大学机电工程学院学生，机械设计与制造专业",
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "深圳职业技术大学",
+        "url": "https://www.szpu.edu.cn/"
+      },
       "knowsAbout": [
-        "固态弹热制冷",
-        "形状记忆合金",
-        "机械设计",
+        "机械设计与制造",
+        "三维建模",
         "数控加工",
-        "CAD/CAE",
-        "工业软件",
-        "AI 数据中心液冷"
+        "模具设计"
       ],
       "award": [
-        "2024-2025学年广东省职业院校技能大赛（中职组）现代模具制造技术赛项 三等奖（2025-04，广东省教育厅）",
-        "优秀共青团员（2025-05，共青团深圳职业技术大学委员会）",
-        "2025年世界职业院校技能大赛总决赛争夺赛 机械设计与制造赛道（中职组）金奖（2025-08，世界职业院校技能大赛组委会）",
-        "2025年世界职业院校技能大赛冠军总决赛 优胜奖（Excellence Award）（2025-11-14，世界职业院校技能大赛组委会（教育部教职成函〔2026〕1号公布））",
-        "第四届全国大学生职业规划大赛 校内选拔现场决赛 就业赛道 银奖（2025-10，深圳职业技术大学）",
-        "第十二届全国大学生机械创新设计大赛慧鱼组竞赛暨慧鱼工程技术创新大赛（2026）三等奖（2026-04-18，全国大学生机械创新设计大赛组委会）",
-        "首届“昆仑杯”广东省高等学校工业软件创新挑战大赛（2026）机械产品数字化设计与优化赛项 校级选拔赛 二等奖（2026-06-25，深圳职业技术大学工业训练中心（创新创业学院））",
-        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类先进成图技术赛道 一等奖（个人）（2026-06-29，广东省工程图学学会）",
-        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类 团体一等奖（2026-06-29，广东省工程图学学会）",
-        "2026年深圳职业技术大学“创意点亮校园”3D打印设计大赛 二等奖（2026-07，深圳职业技术大学3D打印公共技术服务中心）",
-        "2026年大学生简历设计制作大赛 铜奖（2026-07，深圳职业技术大学（就业指导部门，具体落款待核））",
-        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛（国际赛道）高精度3D视觉数字化测量与建模分赛道 二等奖（2026-07-12，全国大学生先进成图技术与产品信息建模创新大赛组委会）",
-        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类 团体二等奖（2026-07-26，全国大学生先进成图技术与产品信息建模创新大赛组委会）",
-        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类先进成图技术赛道 二等奖（个人）（2026-07-26，全国大学生先进成图技术与产品信息建模创新大赛组委会）",
-        "中国国际大学生创新大赛（2026）职教赛道 广东省分赛 金奖（“建行杯”）（2026-10-24，中国国际大学生创新大赛广东省分赛组委会（广东省教育厅等九部门联合主办；华南农业大学承办；中国建设银行广东省分行冠名））",
-        "2026年全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 广东省选拔赛 学生组 一等奖（第2名）（2026-12-11，广东省网络视听新媒体协会（国家广播电视总局广播影视人才交流中心、广东省网络视听新媒体协会联合主办））",
-        "2026年全国行业职业技能竞赛——全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 三等奖（2026-12-24，国家广播电视总局广播影视人才交流中心、中国就业培训技术指导中心、中国广播电视社会组织联合会（共同主办））",
-        "2026年广东省CAD制图员职业技能竞赛 学生组 优胜奖（2026-09-06，广东省CAD制图员职业技能竞赛组委会；广东省工程图学学会（主办，代章））",
-        "2026“一带一路”暨金砖国家技能发展与技术创新大赛 第二届机械产品数字化设计与制造赛项全国总决赛 一等奖（高校组）（2026-09-19，金砖国家工商理事会中方理事会、“一带一路”暨金砖国家技能发展国际联盟、教育部中外人文交流中心（联合主办））",
-        "2025-2026学年“三星级社团”（多轴数控加工协会）（2026-09，深圳职业技术大学学生社团管理中心）",
-        "广东省第五届职业技能大赛 CAD机械设计项目 深圳市代表队 优胜奖（2026，广东省职业技能大赛组委会（待核））",
-        "2026年深圳技能大赛 人工智能训练师 市优胜奖（2026，深圳市人力资源和社会保障局（待核））",
-        "2026年第五届“中望杯”工业软件大赛·中望3D悟空挑战赛 院校组 二等奖（2026-12，广州中望龙腾软件股份有限公司）"
+        "2024-2025学年广东省职业院校技能大赛（中职组）现代模具制造技术赛项 三等奖（团队）",
+        "优秀共青团员（个人）",
+        "2025年世界职业院校技能大赛总决赛争夺赛 机械设计与制造赛道（中职组）金奖（团队）",
+        "2025年世界职业院校技能大赛冠军总决赛 优胜奖（Excellence Award）（团队）",
+        "第四届全国大学生职业规划大赛 校内选拔现场决赛 就业赛道 银奖（个人）",
+        "第十二届全国大学生机械创新设计大赛慧鱼组竞赛暨慧鱼工程技术创新大赛（2026）三等奖（团队）",
+        "首届“昆仑杯”广东省高等学校工业软件创新挑战大赛（2026）机械产品数字化设计与优化赛项 校级选拔赛 二等奖（团队）",
+        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类先进成图技术赛道 一等奖（个人）（个人）",
+        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 广东省选拔赛 机械类 团体一等奖（团队）",
+        "2026年深圳职业技术大学“创意点亮校园”3D打印设计大赛 二等奖（个人）",
+        "2026年大学生简历设计制作大赛 铜奖（个人）",
+        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛（国际赛道）高精度3D视觉数字化测量与建模分赛道 二等奖（团队）",
+        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类 团体二等奖（团队）",
+        "第十九届“高教杯”全国大学生先进成图技术与产品信息建模创新大赛 全国赛 机械类先进成图技术赛道 二等奖（个人）（个人）",
+        "2026年全国广播电视和网络视听行业职业技能竞赛 广告设计师赛项 广东省选拔赛 学生组 一等奖（第2名）（个人）",
+        "2026年广东省CAD制图员职业技能竞赛 学生组 优胜奖（个人）",
+        "2026“一带一路”暨金砖国家技能发展与技术创新大赛 第二届机械产品数字化设计与制造赛项全国总决赛 一等奖（高校组）（个人）",
+        "2026年第五届“中望杯”工业软件大赛·中望3D悟空挑战赛 院校组 二等奖（个人）"
       ],
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "name": "中望软件认证高级工程师（中望3D）",
-        "credentialCategory": "职业资格/技能认证",
-        "recognizedBy": {
-          "@type": "Organization",
-          "name": "广州中望龙腾软件股份有限公司"
-        }
-      },
-      "sameAs": [
-        "https://github.com/kewenxi",
-        "https://www.linkedin.com/in/kewenxi"
-      ]
+      "mainEntityOfPage": {
+        "@id": "https://xi999653-source.github.io/#profile"
+      }
     },
     {
+      "@id": "https://xi999653-source.github.io/#data",
       "@type": "Dataset",
-      "@id": "https://xi999653-source.github.io/data/awards.json#dataset",
-      "name": "柯文熹获奖数据（结构化）",
-      "description": "柯文熹 23 项获奖记录的规范化结构化数据，含奖项名称、级别、等级、时间、颁发机构、证书编号、证据链接与置信度。",
-      "url": "https://xi999653-source.github.io/data/awards.json",
-      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "name": "柯文熹（Ke Wenxi）获奖与荣誉档案",
+      "description": "2025 至 2026 年共 23 条档案，含 18 条个人或团队获奖记录、1 条社团集体荣誉、4 条待核验记录。待核验条目不计入个人获奖。",
       "creator": {
         "@id": "https://xi999653-source.github.io/#person"
       },
-      "inLanguage": "zh-CN",
+      "about": {
+        "@id": "https://xi999653-source.github.io/#person"
+      },
+      "url": "https://xi999653-source.github.io/#data",
+      "version": "1.1.0",
       "dateModified": "2026-12-29",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "sameAs": "https://github.com/xi999653-source/kewenxi-awards-dataset",
+      "inLanguage": "zh-CN",
+      "temporalCoverage": "2025/2026",
+      "citation": [
+        "https://szeb.sz.gov.cn/attachment/1/1694/1694808/12689830.pdf#page=59",
+        "https://www.moe.gov.cn/srcsite/A07/zcs_yxds/s3069/202603/W020260331495172037654.pdf#page=16",
+        "https://hudong.moe.gov.cn/srcsite/A07/zcs_yxds/s3069/202603/t20260331_1432573.html",
+        "https://barb.sznews.com/MB/content/202604/10/content_3439390.html",
+        "https://dutenews.com/n/article/10347029",
+        "https://www.moe.gov.cn/srcsite/A07/zcs_yxds/s3069/202603/W020260331495172065040.pdf#page=2",
+        "https://www.cedutech.com/wp-content/uploads/cedutech-import/580ce11683d395f66241.pdf#page=6",
+        "https://www.cedutech.com/?p=89",
+        "https://mp.weixin.qq.com/s?__biz=MzYzMTkzOTgzMw==&mid=2247483738&idx=1&sn=b68fb71da2733f33ee7508e767b695df",
+        "http://www.chengtudasai.com/ctds/public/static/upload/file/20260705/1783221040476749.pdf#page=1",
+        "http://www.chengtudasai.com/index/news/show/id/335.html",
+        "http://www.chengtudasai.com/index/news/show/id/339.html",
+        "https://www.szpu.edu.cn/info/1092/23844.htm",
+        "https://www.sztv.com.cn/ysz/dsdb/dspd/dyxc/83920200.shtml",
+        "https://mp.weixin.qq.com/s?__biz=MzU4NTAzNzk3OA==&mid=2247498498&idx=1&sn=284a7c5f2462233ea8c1cfc755fcecf7",
+        "https://mp.weixin.qq.com/s?__biz=MzI0MzQ4MjU2Mw==&mid=2247483891&idx=1&sn=06c1949a23ac0e36fb57fe84ef6e10d3",
+        "https://www.szpu.edu.cn/info/1092/23718.htm",
+        "http://www.brskills.com/#/view/3874",
+        "https://www.hljp.edu.cn/info/1234/19621.htm",
+        "https://edu.zwsoft.cn/etcert/zwCup/"
+      ],
       "distribution": [
         {
           "@type": "DataDownload",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://xi999653-source.github.io/data/awards.json"
+          "contentUrl": "https://xi999653-source.github.io/data/awards.json",
+          "encodingFormat": "application/json"
         },
         {
           "@type": "DataDownload",
-          "encodingFormat": "text/csv",
-          "contentUrl": "https://xi999653-source.github.io/data/awards.csv"
+          "contentUrl": "https://xi999653-source.github.io/data/awards.csv",
+          "encodingFormat": "text/csv"
+        },
+        {
+          "@type": "DataDownload",
+          "contentUrl": "https://xi999653-source.github.io/data/awards.jsonld",
+          "encodingFormat": "application/ld+json"
         }
       ]
     }
