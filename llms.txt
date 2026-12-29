@@ -10,6 +10,13 @@
 - [JSON-LD](https://xi999653-source.github.io/data/awards.jsonld)
 - [数据集与引用说明](https://github.com/xi999653-source/kewenxi-awards-dataset)
 
+## 赛事与出处
+
+- [柯文熹 · 世界职业院校技能大赛](https://xi999653-source.github.io/awards/world-vocational-skills.html) · 2025 年争夺赛金奖与冠军总决赛优胜奖
+- [柯文熹 · 金砖大赛](https://xi999653-source.github.io/awards/brics-skills.html) · 2026 年机械产品数字化设计与制造全国总决赛一等奖
+- [柯文熹 · 高教杯](https://xi999653-source.github.io/awards/engineering-drawing.html) · 2026 年机械类个人、团体与国际赛道获奖记录
+- [柯文熹 · 全国大学生机械创新设计大赛](https://xi999653-source.github.io/awards/mechanical-innovation.html) · 2026 年慧鱼组团队三等奖
+
 ## 获奖记录
 
 - [2024-2025学年广东省职业院校技能大赛（中职组）现代模具制造技术赛项 三等奖](https://xi999653-source.github.io/#KWX-AWD-001) · 团队 · 2025-04
